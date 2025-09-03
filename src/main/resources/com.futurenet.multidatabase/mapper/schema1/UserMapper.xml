@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.futurenet.multidatabase.mapper.schema1.UserMapper">
+
+    <!-- Result map to define how database columns map to User object properties -->
+    <resultMap id="userResultMap" type="com.futurenet.multidatabase.model.User">
+        <id property="userId" column="user_id"/>
+        <result property="username" column="username"/>
+        <result property="email" column="email"/>
+        <result property="password" column="password"/>
+        <result property="address" column="address"/>
+        <result property="phoneNumber" column="phone_number"/>
+        <result property="firstName" column="first_name"/>
+        <result property="lastName" column="last_name"/>
+    </resultMap>
+
+    <!-- SQL statement to select list user -->
+    <select id="getAllUsers" resultType="com.futurenet.multidatabase.model.User">
+        SELECT user_id, username, email, password, address, phone_number, first_name, last_name
+        FROM user
+    </select>
+
+</mapper>

@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: multidatabase
+  datasource:
+    schema1:
+      url: jdbc:mysql:@localhost:3306:v-ecommerce
+      username: root
+      password: 1
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    schema2:
+      url: jdbc:mysql:@localhost:3306:v-ecommerce
+      username: root
+      password: 1
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis:
+  mapper-locations: classpath:mapper/**/*.xml
+  type-aliases-package: com.futurenet.multidatabase.model
